@@ -26,7 +26,26 @@ var musicalNotes = [
 ];
 
 
-var noteLengths = [0.125, 0.25, 0.5, 1.0];
+
+var noteLengths = [
+  // 通常の音符
+  0.125,
+  0.25,
+  0.5,
+  1.0,
+  2.0,
+
+  // 付点音符
+  0.375,
+  0.75,
+  1.5,
+
+  // 3連符
+  0.5 / 3,
+  1.0 / 3,
+  2.0 / 3
+];
+
 
 var generatedMusic = [];
 var totalDuration = 0;
